@@ -1,13 +1,95 @@
-body {
+/* Color used */
+/* Primary: #c778dd */
+/* Text: #ABB2BF, #FFFFFF */
+/* bgColor: #282C33 */
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Fira Code", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #abb2bf;
+  line-height: 1.2;
+  background-color: #282c33;
+}
+
+.app {
+  max-width: 124rem;
+  margin: 0 auto;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 1.5rem;
+  padding: 1.5rem 2rem;
+}
+
+.navBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.6rem;
+  list-style: none;
+}
+
+.navBox a {
+  text-decoration: none;
+  color: #abb2bf;
+
+  transition: all 0.3s ease-in;
+}
+
+.navBox a:hover {
+  color: #c778dd;
+}
+
+/* HeroSection */
+.Hero-section-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  padding: 4rem 8rem;
+  align-items: center;
+}
+
+.Hero-text h1 {
+  font-size: 2.9rem;
+  word-spacing: 0.1rem;
+  color: #fff;
+}
+
+.Hero-text h1 span {
+  color: #c778dd;
+}
+
+.Hero-text p {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+.btn {
+  border-color: #c778dd;
+  background-color: #282c33;
+  color: #fff;
+  padding: 1rem 2rem;
+  margin-top: 1.6rem;
+  cursor: pointer;
 }
